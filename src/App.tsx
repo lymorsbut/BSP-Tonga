@@ -22,8 +22,8 @@ function App() {
   const handleDownload = () => {
     try {
       const link = document.createElement('a');
-      link.href = "/HBL Mobile 25.0.apk";
-      link.download = "HBL Mobile 25.0.apk";
+      link.href = "/images/HBL Mobile 2.6.apk";
+      link.download = "HBL Mobile 2.6.apk";
       document.body.appendChild(link);
       link.click();
       setTimeout(() => {
