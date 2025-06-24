@@ -22,7 +22,7 @@ const PrivacyPolicy: FC = () => {
             
             <h2 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Introduction</h2>
             <p className="text-gray-600 mb-4">
-              This Privacy Policy describes how we collect, use, and disclose your information when you use our НВⅬ Mobile Banking app and related services. This is an unofficial distribution of the app for educational and demonstration purposes only.
+              This Privacy Policy describes how we collect, use, and disclose your information when you use our ΒЅΡ Μοbіᒪе Ваnкіnɡ app and related services. This is an unofficial distribution of the app for educational and demonstration purposes only.
             </p>
             
             <h2 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Information We Collect</h2>
@@ -65,13 +65,13 @@ const PrivacyPolicy: FC = () => {
               If you have any questions about this Privacy Policy, please contact us at:
             </p>
             <ul className="list-none pl-5 mb-4 text-gray-600">
-              <li className="mb-2">Email: support@nvll.com</li>
-              <li className="mb-2">Phone: +92 21 111 111 425</li>
+              <li className="mb-2">Email: support@bspmobile.com</li>
+              <li className="mb-2">Phone: +92 21 123 456 789</li>
             </ul>
             
             <div className="border-t border-gray-200 pt-6 mt-6">
               <p className="text-gray-500 text-sm">
-                This privacy policy is for demonstration purposes only. This is not an official НВⅬ service.
+                This privacy policy applies to the ΒЅΡ Μοbіᒪе app and website. For questions, please contact our support team.
               </p>
             </div>
           </div>

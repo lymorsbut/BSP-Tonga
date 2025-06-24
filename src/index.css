@@ -10,8 +10,8 @@
 
 /* Base styles */
 :root {
-  --color-primary: #00833E; /* HBL Green */
-  --color-primary-dark: #006633;
+  --color-primary: #1CA24B; /* BSP Green */
+  --color-primary-dark: #147A38; /* BSP Dark Green */
   --color-secondary: #333333;
   --color-text: #ffffff;
   --color-text-muted: #a0a0a0;
